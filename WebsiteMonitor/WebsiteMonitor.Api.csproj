@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WebsiteMonitor.Modules.Authentication\WebsiteMonitor.Modules.Authentication.csproj" />
+    <ProjectReference Include="..\WebsiteMonitor.Modules.Infrastructure\WebsiteMonitor.Modules.Infrastructure.csproj" />
+    <ProjectReference Include="..\WebsiteMonitor.Modules.Monitoring\WebsiteMonitor.Modules.Monitoring.csproj" />
+    <ProjectReference Include="..\WebsiteMonitor.Modules.Notification\WebsiteMonitor.Modules.Notification.csproj" />
+  </ItemGroup>
+
+</Project>

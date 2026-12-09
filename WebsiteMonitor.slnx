@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="WebsiteMonitor.Modules.Authentication/WebsiteMonitor.Modules.Authentication.csproj" />
+  <Project Path="WebsiteMonitor.Modules.Infrastructure/WebsiteMonitor.Modules.Infrastructure.csproj" />
+  <Project Path="WebsiteMonitor.Modules.Monitoring/WebsiteMonitor.Modules.Monitoring.csproj" />
+  <Project Path="WebsiteMonitor.Modules.Notification/WebsiteMonitor.Modules.Notification.csproj" />
+  <Project Path="WebsiteMonitor/WebsiteMonitor.Api.csproj" />
+</Solution>
