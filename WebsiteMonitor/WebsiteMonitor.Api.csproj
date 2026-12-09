@@ -17,4 +17,8 @@
     <ProjectReference Include="..\WebsiteMonitor.Modules.Notification\WebsiteMonitor.Modules.Notification.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
 </Project>
