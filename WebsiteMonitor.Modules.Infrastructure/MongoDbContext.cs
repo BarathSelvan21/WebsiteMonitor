@@ -1,24 +1,15 @@
-﻿using Microsoft.Extensions.Options;
-using MongoDB.Bson;
+using Microsoft.Extensions.Options;
 using MongoDB.Driver;
 using WebsiteMonitor.Modules.Infrastructure.Configuration;
 
-namespace WebsiteMonitor.Modules.Infrastructure
+namespace WebsiteMonitor.Modules.Infrastructure;
+
+public sealed class MongoDbContext
 {
-    public class MongoDbContext
+    public IMongoDatabase Database { get; }
+
+    public MongoDbContext(IMongoClient client, IOptions<MongoDbSettings> options)
     {
-        public IMongoDatabase Database { get; }
-
-        public MongoDbContext(
-            IMongoClient mongoClient,
-            IOptions<MongoDbSettings> options)
-        {
-            var settings = options.Value;
-
-            Database = mongoClient.GetDatabase(settings.DatabaseName);
-
-            Database.RunCommand<BsonDocument>(
-                new BsonDocument("ping", 1));
-        }
+        Database = client.GetDatabase(options.Value.DatabaseName);
     }
 }

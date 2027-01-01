@@ -1,6 +1,5 @@
 using WebsiteMonitor.Extensions;
 using WebsiteMonitor.Middleware;
-using WebsiteMonitor.Modules.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,5 +20,6 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.MapControllers();
+app.MapHealthChecks("/health");
 
 app.Run();

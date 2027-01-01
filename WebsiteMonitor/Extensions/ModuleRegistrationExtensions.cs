@@ -12,7 +12,7 @@ public static class ModuleRegistrationExtensions
     {
         services.AddAuthenticationModule();
         services.AddMonitoringModule();
-        services.AddNotificationsModule();
+        services.AddNotificationModule();
         services.AddInfrastructure(configuration);
         return services;
     }

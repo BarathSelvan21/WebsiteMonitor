@@ -1,6 +1,19 @@
-@WebsiteMonitor_HostAddress = http://localhost:5080
+@host = http://localhost:5080
 
-GET {{WebsiteMonitor_HostAddress}}/weatherforecast/
-Accept: application/json
+GET {{host}}/health
 
 ###
+
+GET {{host}}/api/sites
+
+###
+
+POST {{host}}/api/sites
+Content-Type: application/json
+
+{ "url": "https://example.com", "intervalSeconds": 60 }
+
+###
+
+# Replace SITE_ID with an id from the list
+DELETE {{host}}/api/sites/SITE_ID

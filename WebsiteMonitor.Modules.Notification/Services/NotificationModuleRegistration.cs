@@ -2,9 +2,9 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace WebsiteMonitor.Modules.Notification.Services;
 
-public static class NotificationsModuleRegistration
+public static class NotificationModuleRegistration
 {
-    public static IServiceCollection AddNotificationsModule(this IServiceCollection services)
+    public static IServiceCollection AddNotificationModule(this IServiceCollection services)
     {
         return services;
     }
